@@ -26,6 +26,12 @@ i {display:inline-grid;place-items:center;border-radius:50%;width:22px;height:22
 .quote {padding:22px;margin-top:24px;background:#f3f6f2;border-radius:15px}
 .caption,footer,.reset {color:#526963}
 .quote strong {display:block;font-size:clamp(18px,2.6vw,26px);margin:12px 0;overflow-wrap:anywhere}
+.pay {display:flex;gap:18px;align-items:center;margin:4px 0 16px;padding-top:16px;border-top:1px solid #dfe6df}
+.qr {flex:none;width:112px;height:112px;padding:8px;background:white;border-radius:12px;border:1px solid #dce2dc}
+.qr svg {display:block;width:100%;height:100%}
+.addr {min-width:0;flex:1}
+.addr code {display:block;margin:8px 0 10px;font:500 13px ui-monospace,monospace;color:#182f2c;overflow-wrap:anywhere;line-height:1.5}
+.copy {flex:none;padding:8px 14px;font-size:12px}
 [role=status] {color:#176a54;font-size:14px}
 .primary,.primary:hover {background:#115643;color:white}
 .reset {display:block;border:0;margin:12px auto 0;font-size:13px}
