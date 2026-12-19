@@ -1,0 +1,33 @@
+* {box-sizing:border-box}
+body {margin:0;background:#f2f3ed;color:#182f2c;font:16px system-ui,sans-serif}
+main {width:min(92%,920px);margin:9vh auto}
+header, .summary p {display:flex;align-items:center;justify-content:space-between}
+header {margin-bottom:24px;font-size:21px;letter-spacing:-.7px}
+b {font-size:30px;vertical-align:-2px;color:#177960}
+.tag,.caption {font:600 11px ui-monospace,monospace;letter-spacing:1.4px;text-transform:uppercase}
+.tag {background:#e2e8da;padding:8px 12px;border-radius:20px}
+article {display:grid;grid-template-columns:38% 62%;border-radius:24px;overflow:hidden;box-shadow:0 18px 60px #1b372811}
+section {padding:42px;background:white;min-width:0}
+.summary {background:radial-gradient(ellipse at bottom left,#2f6855,transparent 65%),#103933;color:#fff;display:flex;flex-direction:column}
+.summary .caption {color:#b8deab}
+h1 {font-size:46px;letter-spacing:-2px;margin:14px 0 20px}
+small {font-size:14px;letter-spacing:1px;color:#bad2cc}
+p {font-size:14px;border-top:1px solid #ffffff30;padding-top:20px}
+.space {flex:1}
+aside {color:#daebe2;line-height:1.65;font-size:14px}
+h2 {font-size:23px;margin:0 0 20px;letter-spacing:-.6px}
+h3 {font-size:14px;margin-top:28px}
+.assets,.actions {display:flex;gap:8px}
+button {flex:1;border-radius:11px;border:1px solid #dce2dc;padding:13px 5px;background:white;color:inherit;cursor:pointer;font:600 14px system-ui}
+button:hover {background:#f0f8f5}
+button[aria-pressed=true] {background:#eff8f2;border-color:#14684e;box-shadow:inset 0 0 0 1px #14684e}
+i {display:inline-grid;place-items:center;border-radius:50%;width:22px;height:22px;color:white;font:600 15px system-ui;margin-right:6px}
+.btc{background:#ee8917}.eth{background:#5265ce}.ltc{background:#3968af}.usdt_trc20{background:#169576}
+.quote {padding:22px;margin-top:24px;background:#f3f6f2;border-radius:15px}
+.caption,footer,.reset {color:#526963}
+.quote strong {display:block;font-size:clamp(18px,2.6vw,26px);margin:12px 0;overflow-wrap:anywhere}
+[role=status] {color:#176a54;font-size:14px}
+.primary,.primary:hover {background:#115643;color:white}
+.reset {display:block;border:0;margin:12px auto 0;font-size:13px}
+footer {text-align:center;margin:24px;font-size:12px}
+@media(max-width:760px){main{margin:4vh auto}article{grid-template-columns:100%}section{padding:22px}h1{font-size:32px;margin:8px 0}p{margin:0 0 14px;padding-top:12px}aside{font-size:12px}i{display:grid;margin:0 auto 5px}button{font-size:12px}.actions{gap:4px}}
